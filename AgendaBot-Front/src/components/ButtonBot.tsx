@@ -7,6 +7,7 @@ import {
   useColorModeValue,
   Slide,
   CloseButton,
+  Link,
 } from "@chakra-ui/react";
 import { useState } from "react";
 
@@ -88,7 +89,8 @@ export default function ButtonBot() {
           </Text>
           <Text fontSize="sm">
             O bot ainda não foi integrado à página web. <br />
-            No momento, está disponível apenas via Telegram.
+            No momento, está disponível apenas via Telegram. <br />
+            <Link target="_blank" color={"blue.500"} href="https://t.me/TestingFSJ_bot"> Clique aqui para entrar</Link>
           </Text>
         </Box>
       </Slide>
